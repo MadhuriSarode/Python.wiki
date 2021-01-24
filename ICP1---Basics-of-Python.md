@@ -1,10 +1,10 @@
-**Student ID : 16294879**
+**Student ID: 16294879**
 
-Purpose: Learn about pycharm installation and being familiar with python programming concepts.
+**Purpose**: Learn about pycharm installation and being familiar with python programming concepts.
 
-Plan: Installation of pycharm, configure github repository newly created on the local machine. Execute 3 programs in python.
+**Plan**: Installation of pycharm, configure GitHub repository newly created on the local machine. Execute 3 programs in python.
 
-Programming elements : Python Features, Applications, Installation, Python version, Data types, Operators, Conditional Statements
+**Programming elements**: Python Features, Applications, Installation, Python version, Data types, Operators, Conditional Statements
 
 
 ***
@@ -12,13 +12,13 @@ Programming elements : Python Features, Applications, Installation, Python versi
 # ICP Challenge
 
 
-## 1. State differences between Python 2 and Python 3 version.
+## 1. State differences between Python 2 and Python 3 versions.
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP1/Documentation/ICP1_6.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP1/Documentation/ICP1_7.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP1/Documentation/ICP1_8.png)
 
-## 2a. Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
+## 2a. Input the string “Python” as a list of characters from the console, delete at least 2 characters, reverse the resultant string and print it.
 
 The below code shows that the input is obtained from the user as a list of characters with spaces as separators. Then they are converted into a string. Two characters _**yt**_ in the word _**python**_ are deleted. The resulting string is reversed. 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP1/Documentation/ICP1_1.png)
