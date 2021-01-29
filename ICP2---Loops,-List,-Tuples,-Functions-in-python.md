@@ -4,7 +4,7 @@
 
 **Programming elements**: Loops, List, Tuples, Functions in python
 
-**Video link**: 
+**Video link**: https://drive.google.com/file/d/19P6rmxjJ8qJKtRIlxWHBHgs44j9ojuWD/view?usp=sharing
 
 ***
 
