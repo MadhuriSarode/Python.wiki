@@ -17,7 +17,7 @@ The instances of Fulltime Employee class calls the functions of its class as wel
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_2.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_3.png)
 
-2. Web scraping
+### 2. Web scraping
 Wiki page mentioned - https://en.wikipedia.org/wiki/Deep_learning is parsed and data is extracted from it converting it to text format.
 Selecting the HTML tags required, we print out the title of the page.
 Iterating through a for loop of all the links in the page with (‘a’ tag) to return the link using attribute "href".
@@ -26,7 +26,7 @@ The above results are saved in a text file.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_4.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_5.png)
 
-3. Numpy
+### 3. Numpy
 A random vector of size 20 is created using 
 Using reshape function, the array is reduced to 4 by 5. Maximum in each row is extracted and in it's place 0 is substituted.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_6.png)
