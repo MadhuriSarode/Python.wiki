@@ -7,11 +7,11 @@ Video link:
 ***
 
 ## In-class programming
-### 1. Create a class Employee and then do the following
+### 1.  Employee class
 Created a data member to count the number of Employees and a constructor to initialize name, family, salary, department.
 The function to the average salary uses class variables number of employees and total salary (which is added up in a class variable every time an instance of a new employee is created).
 Full-time Employee class inherits the properties of the Employee class and has 2 new properties state and ID.
-The instances of Fulltime Employee class calls the functions of its class as well as its parent's
+The instances of Full-time Employee class calls the functions of its class as well as its parent's
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_1.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP3/Documentation/ICP3_2.png)
