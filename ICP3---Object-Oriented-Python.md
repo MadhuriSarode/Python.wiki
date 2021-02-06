@@ -2,7 +2,7 @@ Student ID: 16294879
 
 Programming elements: Object-Oriented concepts (classes, constructors, inheritance etc.)
 
-Video link: 
+Video link: https://drive.google.com/file/d/1i5GifNpdB_9YqIa_k9G_1Fi5QpiVezmb/view?usp=sharing
 
 ***
 
