@@ -9,6 +9,7 @@
 # ICP Challenge
 ### 1. Find the correlation between the ‘survived’(target column) and ‘sex’ column for the Titanic use-case in class.
 ### In the below code we can see that the correlation coefficient has been calculated for survived column and sex column. The result is positive which states that both are positively correlated.
+Since the sex feature or attribute is correlated to the target survived column, we can keep the attribute for calculation.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP4/Documentation/ICP4_1.png)
 ### Output
 The plots for the respective columns and the correlation coefficient is given below.
