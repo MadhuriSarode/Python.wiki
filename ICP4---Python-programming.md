@@ -31,4 +31,5 @@ The plots for the respective columns and the correlation coefficient is given be
 **The accuracy score for 20% test dataset is given below**
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP4/Documentation/ICP4_9.png)
 **The accuracy score for 40% test dataset is given below**
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP4/Documentation/ICP4_10.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP4/Documentation/ICP4_11.png)
+# As we see that the accuracy of both the models for 40% of test data is more compared to 20% of the test data
