@@ -4,7 +4,7 @@
 
 **Programming elements** : Classification algorithms, Scikit, Advanced concept related to machine learning algorithm like overfitting, underfitting, cross-validation, evaluation for clustering methods.
 
-**Video link**: ***
+**Video link**: https://drive.google.com/file/d/1RZ0lQW7oNLaA6A-7km0hHedaoLhjmQj8/view?usp=sharing ***
 
 # ICP Challenge
 ### 1. Find the correlation between the ‘survived’(target column) and ‘sex’ column for the Titanic use-case in class.
