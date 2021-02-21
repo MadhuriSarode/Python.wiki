@@ -6,7 +6,7 @@
 
 **Programming elements**: Python Features, Applications, Installation, Python version, Data types, Operators, Conditional Statements
 
-**Video link** : 
+**Video link** : https://drive.google.com/file/d/1DDncQiAH_xJA351T_2FWlPluNrOKOvFc/view?usp=sharing
 
 
 ***
