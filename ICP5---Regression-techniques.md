@@ -10,4 +10,45 @@
 
 
 ***
+## 1.Delete all the outlier data for the GarageArea field (for the same data set in the use case: House Prices).
+### The below source code shows the multiple regression model fit for training data. The outliers of the data are found and removed using the mean and standard deviation of the data. Also, a second solution that picks out the same set of outliers is given which is using the z-score method.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_1.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_2.png)
 
+***
+
+### The below graph shows the output r-square and RMSE and the scatter plot of the data.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_3.png)
+
+***
+
+### Here we can see that the outliers above 1000 are removed.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_4.png)
+
+***
+
+### Output
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_5.png)
+
+***
+
+## 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
+### Here the source code shows the multiple regression model fit on the restaurant dataset.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_6.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_7.png)
+
+***
+
+### Evaluating the performance using test dataset and visualize results
+### Scatter plot of the model
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_8.png)
+
+***
+
+### Heatmap of the correlation
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_9.png)
+
+***
+
+## 3. Find top 5most correlated features to the target label(revenue) 
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_10.png)
