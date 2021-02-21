@@ -51,4 +51,9 @@
 ***
 
 ## 3. Find top 5most correlated features to the target label(revenue) 
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_10.png)
+### We know the top 5 correlated features for target column revenue. A new multiple regression model is built using these 5 features only and dropping other columns from the csv file data.
+## Since this time just the highly correlated columns are alone used, a better R-square is obtained, meaning the model is well trained and more predictable 
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_11.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_12.png)
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/Documentation/ICP5_13.png)
