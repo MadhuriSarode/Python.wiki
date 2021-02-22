@@ -19,29 +19,34 @@
 ***
 ## Design/Implementation
 ### 1.Delete all the outlier data for the GarageArea field (for the data set House Prices).
-The below source code shows the multiple regression model fit for training data. The outliers of the data are found and removed using the mean and standard deviation of the data. Also, a second solution that picks out the same set of outliers is given which is using the z-score method.
+The below source code shows the regression model fit for training data. The outliers of the data are found and removed using the mean and standard deviation of the data. Also, a second solution that picks out the same set of outliers is given which is using the z-score method.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_1.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_2.png)
 
 ***
 
-### The below graph shows the output r-square and RMSE and the scatter plot of the data.
+The below graph shows the output r-square and RMSE and the scatter plot of the data. We can see there are few outliers after 1100 data points.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_3.png)
 
 ***
 
-### Here we can see that the outliers above 1000 are removed.
+Here we can see that the outliers above 1100 are removed.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_4.png)
 
 ***
 
-### Output
+**Output** : 
+
+a.The R-square(a relative measure of fit) is 0.86 which is fairly very high indicating, the better the model fit to data.
+
+b.The RMSE value is very low 0.023(an absolute measure of fit) shows a better fit.
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_5.png)
 
 ***
 
-## 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
-### Here the source code shows the multiple regression model fit on the restaurant dataset.
+### 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
+ Here the source code shows the multiple regression model fit on the restaurant dataset. The target column is revenue and the 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_6.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_7.png)
 
