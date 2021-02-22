@@ -46,27 +46,42 @@ b.The RMSE value is very low 0.023(an absolute measure of fit) shows a better fi
 ***
 
 ### 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.
- Here the source code shows the multiple regression model fit on the restaurant dataset. The target column is revenue and the 
+Here the source code shows the multiple regression model fit on the restaurant dataset. The target column is revenue and the model is fit considering all the column's correlation on the target feature. The test size and the random state of the data is adjusted to the best possible R-square value which is our goal whenever we try to build a model. 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_6.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_7.png)
 
 ***
 
-### Evaluating the performance using test dataset and visualize results
-### Scatter plot of the model
+**Evaluating the performance using test dataset and visualize results**
+This Scatter plot shows the training data points for which the model is fit.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_8.png)
 
 ***
 
-### Heatmap of the correlation
+**Heatmap of the correlation**
+The following map shows what variables are correlated to what degree and also how they are correlated to the target feature.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_9.png)
 
 ***
 
-## 3. Find top 5most correlated features to the target label(revenue) 
-### We know the top 5 correlated features for target column revenue. A new multiple regression model is built using these 5 features only and dropping other columns from the csv file data.
-## Since this time just the highly correlated columns are alone used, a better R-square is obtained, meaning the model is well trained and more predictable 
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_11.png)
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_12.png)
+### 3. Find top 5 most correlated features to the target label(revenue) 
 
+The source code for finding top 5 correlated features 
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_14.png)
+
+**Output:** 
+The Top 5 features listed in descending order in the output.
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_15.png)
+
+We know the top 5 correlated features for target column revenue from the output. A new multiple regression model is built using these 5 features only and dropping other columns from the data frame.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_12.png)
+Scatter plot of the data points and the regression line for the model fit using only highly correlated top 5 features.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_13.png)
+
+
+***
+**Output:**
+
+`Since this time just the highly correlated columns(more relevant and impacting on target feature) are used, a better R-square is obtained, meaning the model is well trained and more predictable `
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP5/ScreenShots/ICP5_11.png)
