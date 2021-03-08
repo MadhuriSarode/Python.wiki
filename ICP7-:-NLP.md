@@ -45,6 +45,11 @@ The following is the data extracted from the URL
 
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP7/Documentation/ICP7_8.png)
+
+
+**The following shows the source code for text processing**
+
+
 2a. **Tokenization** : Data from input file is split into tokens and saved in a text file.
 
 
@@ -110,6 +115,8 @@ Lemmatization output:
 
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP7/Documentation/ICP7_15.png)
+
+
 Trigrams output:
 
 
