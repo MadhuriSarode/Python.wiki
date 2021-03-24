@@ -1,17 +1,17 @@
-Student ID : 16294879
+**Student ID** : 16294879
 
 **ICP description**: discussNeural Network, Backpropagation, Activation Function,Linear Regression, Cost/Loss Functions, Gradient Descent (Optimization Algorithm) and Learning Rate.
 
-Objective:
+**Objective**:
 
 1.Plot the loss and accuracy for both training data and validation data using the history object in the source code.
 2.Plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image.
 3.We had used 2 hidden layers and Relu activation. Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens.
 4.Run the same code without scaling the imagesand check the performance?
 
-Source code : https://github.com/MadhuriSarode/Python/tree/main/ICP9_DL
+**Source code** : https://github.com/MadhuriSarode/Python/tree/main/ICP9_DL
 
-Video link : https://drive.google.com/file/d/11M_pseUUCVDvzOM5ElFJGLbhAPhUTenU/view?usp=sharing
+**Video link** : https://drive.google.com/file/d/11M_pseUUCVDvzOM5ElFJGLbhAPhUTenU/view?usp=sharing
 
 
 ***
