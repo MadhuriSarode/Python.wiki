@@ -17,4 +17,40 @@ Video link : https://drive.google.com/file/d/1RaYKjvzuJK8QNnmzP-wzleCzr0b_tqrs/v
 
 ***
 
+### Question1
+The below source code shows the layers added to the model. The many new network points in the middle of output and input.
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP8_DL/Documentation/ICP8_1.png)
+
+
+The accuracy of the model without the layers added is more compared to the model with many layers.
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP8_DL/Documentation/ICP8_5.png)
+
+
+### Question2
+
+When the dataset changes to a new one, the breast cancer dataset, we replace the diagnosis column with numerical data from the alphabetical one for calculations.
+The accuracy is as shown in the output.
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP8_DL/Documentation/ICP8_2.png)
+
+
+### Breast cancer dataset
+
+The below dataset shows the nonnumerical column.
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP8_DL/Documentation/ICP8_3.png)
+
+
+### Question3
+
+With normalization using standard scalar, the accuracy decreases.
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP8_DL/Documentation/ICP8_4.png)
 
