@@ -18,10 +18,20 @@
 
 ## Task1
 
+There are two mistakes in the given source code.
+
+1.The input dimension value is missing and since we have 2000 number words, which can be obtained using numpy.prod function, we need to replace it in input_dim parameter in adding model layers which is the Size of the vocabulary.
+
+2.We have a multi-class classification problem, the activation function should be Softmax which is used for multi-classification in the Logistic Regression model. Here the outputs are mutually exclusive. Whereas Sigmoid is used for binary classification in the Logistic Regression model.
+
+
 ***
 
 
 ## Task2
+Adding an embedding layer to the model, we see that the loss value has increased from 1.05 to 1.49 and the accuracy has dropped from 0.505 to 0.47.
+
+We preprocess the data: Considering the review column from the dataset, extracting sentences and tokenizing it.
 
 ***
 
