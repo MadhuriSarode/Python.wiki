@@ -7,9 +7,9 @@
 2. Add embedding layer to the model, to check for any improvement.
 3. Apply the code on 20_newsgroup data and check for results.
 
-**Source code** : 
+**Source code** : https://github.com/MadhuriSarode/Python/tree/main/ICP10_DL
 
-**Video link** : 
+**Video link** : https://drive.google.com/file/d/1p7vGEFwe_bmUM_mmbwSniPoak8qBHpUw/view?usp=sharing
 
 
 ***
@@ -48,18 +48,30 @@ Extracting the data 20_newsgroup data.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_7.png)
 
 Training the model after preprocessing the data.
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_8.png)
+
+
 **Output:** Shows the loss and accuracy of the model and also the prediction
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
+
+
 **Plot:**
 Shows the decline in loss and accuracy
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
 
 ***
 
-## Bonus question
+## Bonus question1
 
 1.Plot the loss and accuracy using history object
+
+
 The plot of the model without embedding layer is as given below.
 
 The plot of the model with the embedding layer is given below.
@@ -67,8 +79,10 @@ The plot of the model with the embedding layer is given below.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_5.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
 ***
+## Bonus question2
+2.Predict over one sample of data and check what will be the prediction for that.
 
-2.Predict over one sample of data and check what will be the prediction for that
+
 As we can see, the actual prediction was 6, but the prediction predicted was 12, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_4.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
