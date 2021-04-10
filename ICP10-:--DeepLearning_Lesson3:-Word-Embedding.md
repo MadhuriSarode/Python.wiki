@@ -36,9 +36,21 @@ Embedding captures some of the semantics of the input by placing semantically si
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_2.png)
 
-The below plot shows the decline in accuracy and loss values.
+**Output1**. : Where the predicted output is wrong
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_6.png)
+
+
+The below plot shows the decline in accuracy and loss values.
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_5.png)
+
+**Output2** : Where the predicted output is right
+
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_11.png)
 ***
 
 
@@ -87,7 +99,13 @@ The plot of the model with the embedding layer is given below.
 ## Bonus question2
 2.Predict over one sample of data and check what will be the prediction for that.
 
+The source code for prediction is as follows using predict_classes function
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_4.png)
+
+
+As we can see, the actual prediction was 2, but the prediction predicted was 2. 
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_11.png)
 
 As we can see, the actual prediction was 6, but the prediction predicted was 12, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_4.png)
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
