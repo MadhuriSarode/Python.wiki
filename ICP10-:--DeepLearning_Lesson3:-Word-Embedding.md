@@ -43,12 +43,17 @@ The below plot shows the decline in accuracy and loss values.
 
 
 ## Task3
-Applying the model on 20_newsgroup data, 
+Extracting the data 20_newsgroup data.
 
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_7.png)
+
+Training the model after preprocessing the data.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_8.png)
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
+**Output:** Shows the loss and accuracy of the model and also the prediction
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
+**Plot:**
+Shows the decline in loss and accuracy
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
 
 ***
 
@@ -64,5 +69,6 @@ The plot of the model with the embedding layer is given below.
 ***
 
 2.Predict over one sample of data and check what will be the prediction for that
-As we can see, the actual prediction was 2, but the prediction predicted was 1, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
+As we can see, the actual prediction was 6, but the prediction predicted was 12, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_4.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
