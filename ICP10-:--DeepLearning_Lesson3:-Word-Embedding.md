@@ -23,7 +23,7 @@ There are two mistakes in the given source code.
 1.The input dimension value is missing and since we have 2000 number words, which can be obtained using numpy.prod function, we need to replace it in input_dim parameter in adding model layers which is the Size of the vocabulary.
 
 2.We have a multi-class classification problem, the activation function should be Softmax which is used for multi-classification in the Logistic Regression model. Here the outputs are mutually exclusive. Whereas Sigmoid is used for binary classification in the Logistic Regression model.
-
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_1.png)
 
 ***
 
@@ -34,14 +34,21 @@ Adding an embedding layer to the model, we see that the loss value has increased
 We preprocess the data: Considering the review column from the dataset, extracting sentences, and tokenizing it.
 Embedding captures some of the semantics of the input by placing semantically similar inputs close together in the embedding space.
 
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_2.png)
 
 The below plot shows the decline in accuracy and loss values.
-
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_6.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_5.png)
 ***
 
 
 ## Task3
 Applying the model on 20_newsgroup data, 
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_7.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_8.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_10.png)
 
 ***
 
@@ -51,8 +58,11 @@ Applying the model on 20_newsgroup data,
 The plot of the model without embedding layer is as given below.
 
 The plot of the model with the embedding layer is given below.
-
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_3.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_5.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
 ***
 
 2.Predict over one sample of data and check what will be the prediction for that
 As we can see, the actual prediction was 2, but the prediction predicted was 1, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_4.png)
