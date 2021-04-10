@@ -31,21 +31,28 @@ There are two mistakes in the given source code.
 ## Task2
 Adding an embedding layer to the model, we see that the loss value has increased from 1.05 to 1.49 and the accuracy has dropped from 0.505 to 0.47.
 
-We preprocess the data: Considering the review column from the dataset, extracting sentences and tokenizing it.
+We preprocess the data: Considering the review column from the dataset, extracting sentences, and tokenizing it.
+Embedding captures some of the semantics of the input by placing semantically similar inputs close together in the embedding space.
+
+
+The below plot shows the decline in accuracy and loss values.
 
 ***
 
 
 ## Task3
-
+Applying the model on 20_newsgroup data, 
 
 ***
 
 ## Bonus question
 
 1.Plot the loss and accuracy using history object
+The plot of the model without embedding layer is as given below.
 
+The plot of the model with the embedding layer is given below.
 
 ***
 
 2.Predict over one sample of data and check what will be the prediction for that
+As we can see, the actual prediction was 2, but the prediction predicted was 1, which shows the inefficiency of the model and need to tain better. Sometimes the model can predict correctly too.
