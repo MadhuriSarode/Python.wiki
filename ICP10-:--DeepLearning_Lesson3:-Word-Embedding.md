@@ -69,14 +69,19 @@ Shows the decline in loss and accuracy
 
 ## Bonus question1
 
-1.Plot the loss and accuracy using history object
+1.Plot the loss and accuracy using history object using plot function.
 
+
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_3.png)
 
 The plot of the model without embedding layer is as given below.
 
-The plot of the model with the embedding layer is given below.
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_3.png)
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_5.png)
+
+The plot of the model with the embedding layer is given below.
+
+
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP10_DL/Documentation/ICP10_9.png)
 ***
 ## Bonus question2
