@@ -13,7 +13,7 @@
 
 **Source code**: https://github.com/MadhuriSarode/Python/tree/main/ICP11_DL/Source/DeepLearning_Lesson4
 
-**Video link**: 
+**Video link**:  https://drive.google.com/file/d/1oTsrdlHn2mmxBpKNIQPR_MqI85fAg4oI/view?usp=sharing
 
 
 ***
