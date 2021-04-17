@@ -29,9 +29,9 @@ Before adding the CNN layers, the accuracy of the given source code is 65.69%
 And after adding the layers in the source code, it is as follows.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_4.png)
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_5.png)
-### Output :
+### Output : The accuracy is 69.24 %
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_8.png)
-Therefore the accuracy has
+## Therefore the accuracy has defenitely increased from 65.69% to 69.24 %
 
 
 
@@ -48,7 +48,7 @@ However, not all the time are the images predicted correctly. This shows that th
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_6.png)
 
 Output:
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_9.png)
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_8.png)
 
 
 ***
@@ -57,10 +57,10 @@ Output:
 
 To visualize the loss and accuracy, we use the history object which contains the data/ output from the model fit. The more the accuracy, the better the model is. The loss and accuracy are calculated by training the model with training data and then testing it using test data.
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_6.png)
-The below plot shows the loss value
+The below plot shows the loss value where it is lesser for test data
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_10.png)
-The below plot shows the accuracy values.
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_11.png)
+The below plot shows the accuracy values which is higher for the test data.
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_9.png)
 
 ***
 
@@ -68,4 +68,5 @@ The below plot shows the accuracy values.
 ## Bonus Question : Predict the first 4 images of the test data using the above model h5
 ![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_7.png)
 
-![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_12.png)
+As we can see, once the model has been converted to .h5 format too, it predicts the images correctly
+![](https://github.com/MadhuriSarode/Python/blob/main/ICP11_DL/Documentation/ICP11_DL/ICP11_11.png)
