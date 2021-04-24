@@ -12,7 +12,7 @@
 
 **Source code**: https://github.com/MadhuriSarode/Python/tree/main/ICP12_DL
 
-**Video link**: 
+**Video link**: https://drive.google.com/file/d/1VRWP2pSF5jajsAxcma2AYGzIZzGWOvNq/view?usp=sharing
 
 
 ***
