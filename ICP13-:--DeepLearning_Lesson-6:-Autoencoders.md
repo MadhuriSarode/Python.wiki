@@ -2,9 +2,9 @@
 
 ICP description on types and applications of Autoencoder.
 
-**Source code**: 
+**Source code**:  https://github.com/MadhuriSarode/Python/blob/main/ICP13_DL/Source/autoencoder.py
 
-**Video link**: 
+**Video link**: https://drive.google.com/file/d/1aiyipYet9l9rIEf9xj_fvE4abb5b5Ted/view?usp=sharing
 
 
 ***
